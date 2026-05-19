@@ -1,0 +1,18 @@
+{
+  "plugins": [],
+  "trailingComma": "all",
+  "semi": true,
+  "singleQuote": false,
+  "jsxSingleQuote": false,
+  "endOfLine": "lf",
+  "tabWidth": 2,
+  "importOrder": [
+    "^react(.*)",
+    "<THIRD_PARTY_MODULES>",
+    "@api",
+    "@(assets|components|constants|helpers|pages|providers|store|temp|utils|/)",
+    "^[./]"
+  ],
+  "importOrderSeparation": true,
+  "importOrderSortSpecifiers": true
+}
